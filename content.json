@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-16T15:16:16.556Z",
+    "updatedAt": "2026-11-28T11:55:20.259Z",
     "version": 2,
     "generated": [
       "index.html",
@@ -352,6 +352,18 @@
                   "alt": "Коробка с мандаринами и яблоками",
                   "w": 1280,
                   "h": 960
+                },
+                {
+                  "src": "images/newyear-elka-poster.jpg",
+                  "alt": "",
+                  "w": 1280,
+                  "h": 720
+                },
+                {
+                  "src": "images/newyear-zal-poster.jpg",
+                  "alt": "",
+                  "w": 720,
+                  "h": 1280
                 }
               ]
             },

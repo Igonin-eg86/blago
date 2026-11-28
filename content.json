@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T11:55:20.259Z",
+    "updatedAt": "2026-11-28T11:55:58.418Z",
     "version": 2,
     "generated": [
       "index.html",
@@ -335,6 +335,18 @@
               "icon": "gift",
               "images": [
                 {
+                  "src": "images/newyear-elka-poster.jpg",
+                  "alt": "",
+                  "w": 1280,
+                  "h": 720
+                },
+                {
+                  "src": "images/newyear-zal-poster.jpg",
+                  "alt": "",
+                  "w": 720,
+                  "h": 1280
+                },
+                {
                   "src": "images/newyear-01.jpg",
                   "alt": "Дети с новогодними подарками",
                   "w": 960,
@@ -352,18 +364,6 @@
                   "alt": "Коробка с мандаринами и яблоками",
                   "w": 1280,
                   "h": 960
-                },
-                {
-                  "src": "images/newyear-elka-poster.jpg",
-                  "alt": "",
-                  "w": 1280,
-                  "h": 720
-                },
-                {
-                  "src": "images/newyear-zal-poster.jpg",
-                  "alt": "",
-                  "w": 720,
-                  "h": 1280
                 }
               ]
             },
